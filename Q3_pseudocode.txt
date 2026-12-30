@@ -1,0 +1,12 @@
+ALGORITHM AllocateNextSlot(doctorIndex, isBooked[][], slots[][])
+  BEGIN
+    IF doctorIndex < 0 OR doctorIndex >= LENGTH(slots) THEN RETURN "INVALID_DOCTOR" END IF
+    FOR slotIndex <- 0 TO LENGTH(slots[doctorIndex]) - 1 DO
+      IF slots[doctorIndex][slotIndex] == NULL THEN CONTINUE END IF
+      IF isBooked[doctorIndex][slotIndex] == FALSE THEN
+        isBooked[doctorIndex][slotIndex] <- TRUE
+        RETURN slots[doctorIndex][slotIndex]
+      END IF
+    END FOR
+    RETURN "NO_SLOT_AVAILABLE"
+  END

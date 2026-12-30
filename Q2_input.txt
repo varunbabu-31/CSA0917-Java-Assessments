@@ -1,0 +1,1 @@
+3 doctors with 4, 2, and 3 time slots respectively.

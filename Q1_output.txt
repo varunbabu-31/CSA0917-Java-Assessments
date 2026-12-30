@@ -1,0 +1,1 @@
+Identified 7 candidate classes, attributes, operations, inputs, outputs, and business rules.

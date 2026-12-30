@@ -1,0 +1,3 @@
+Karthik | Priority: 4 | Fee: Rs.400.0
+Lakshmi | Priority: 1 | Fee: Rs.500.0
+Meena | Priority: 3 | Fee: Rs.400.0

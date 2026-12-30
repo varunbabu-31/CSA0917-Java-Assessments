@@ -1,0 +1,1 @@
+UML hierarchy and inheritance vs composition justification documented in the report.

@@ -1,0 +1,1 @@
+SIMATS-standard pseudocode verified for slot allocation and priority queue selection.
